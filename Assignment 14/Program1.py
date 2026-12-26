@@ -1,7 +1,6 @@
 
 
-def square(num):
-    return num * num
+square = lambda number: number ** 2
 
 def main():
     number = int(input("Enter the number: "))
